@@ -10,6 +10,8 @@
 >These files are designed purely for testing purposes and to get feedback on new features, and are **not for clinical use**.
 >
 > If you have feedback on improvements or further updates to these files, please contact the IPD team at [ipdsubs@anthonynolan.org](mailto:ipdsubs@anthonynolan.org)
+>
+> Please return any and all feedback you have on these XML files to the [IPD team](mailto:ipdsubs@anthonynolan.org) by the **30th of November 2026**.
 
 ## Overview
 Following user feedback and requests for features from the wider HLA community we are considering making updates to the database XML files.
